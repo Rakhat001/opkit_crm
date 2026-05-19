@@ -1,0 +1,17 @@
+{
+  "name": "opkit-crm-workspace",
+  "version": "1.0.0",
+  "description": "Mini-CRM with real-time tasks using NestJS, React, PostgreSQL, Redis, and WebSockets",
+  "scripts": {
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "db:logs": "docker compose logs -f",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run start:dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "test:backend": "cd backend && npm run test"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

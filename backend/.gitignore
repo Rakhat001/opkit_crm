@@ -1,0 +1,33 @@
+# Dependency directories
+node_modules/
+
+# Compiled output
+dist/
+/generated/prisma/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# NestJS build info / TypeScript build info
+*.tsbuildinfo
+tsconfig.build.tsbuildinfo
+
+# Test / Coverage
+coverage/
+.nyc_output/
+
+# Editor/IDE files (covered by root, but kept for standalone safety)
+.vscode/
+.idea/
+.DS_Store
